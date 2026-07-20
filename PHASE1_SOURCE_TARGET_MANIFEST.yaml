@@ -1,0 +1,23 @@
+manifest_version: 1.0.0
+migration_task: TASK-119
+source_repository:
+  identity: YQP_V1_SOURCE_REPOSITORY_NOT_YET_ATTACHED
+  starter_archive: YIL_ST_TRADING_PROJECT_STARTER.zip
+  starter_role: LEGACY_DESIGN_REFERENCE_ONLY
+  starter_contains_operational_task_111_118_code: false
+target_repository:
+  name: yil-quant-platform-v2
+  platform_version: 2.0.0
+migration_entries:
+  - source: starter/docs/architecture/01_Project_Design_Document.md
+    target: legacy_reference/STARTER_PROJECT_DESIGN_REFERENCE.md
+    action: REFERENCE_ONLY
+    reason: initial prototype vision
+  - source: starter/docs/pipeline/01_Development_Strategy.md
+    target: legacy_reference/STARTER_LEGACY_ROADMAP_REFERENCE.md
+    action: REFERENCE_ONLY
+    reason: superseded technology-oriented roadmap
+  - source: TASK-111..TASK-118 source artifacts
+    target: contracts_registry_src_tests
+    action: PENDING_SOURCE_REPOSITORY_ATTACHMENT
+    reason: starter archive does not contain the accepted Phase 1 implementation

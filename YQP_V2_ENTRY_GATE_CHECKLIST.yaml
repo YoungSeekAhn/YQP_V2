@@ -1,0 +1,18 @@
+contract_version: 1.0.0
+gate_id: YQP_V2_TASK_200_ENTRY
+required:
+  project_identity_accepted: true
+  active_platform_version: 2.0.0
+  repository_architecture_present: true
+  phase_roadmap_present: true
+  artifact_adoption_register_present: true
+  migration_manifest_present: true
+  phase_1_limitations_preserved: true
+  task_118_operational_status: BLOCKED_TEMPORAL_ALIGNMENT
+  future_date_assumption_prohibited: true
+  generated_operational_input_prohibited: true
+  silent_fallback_prohibited: true
+  cross_date_substitution_prohibited: true
+result_policy:
+  all_required_true: READY_TO_START_TASK_200
+  otherwise: BLOCKED_TRANSITION_INCOMPLETE

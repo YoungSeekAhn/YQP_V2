@@ -1,0 +1,23 @@
+mapping_version: 1.0.0
+platform_version: 2.0.0
+phase_ranges:
+  phase_1: TASK-100..TASK-199
+  phase_2: TASK-200..TASK-299
+  phase_3: TASK-300..TASK-399
+  phase_4: TASK-400..TASK-499
+  phase_5: TASK-500..TASK-599
+  phase_6: TASK-600..TASK-699
+  phase_7: TASK-700..TASK-799
+  phase_8: TASK-800..TASK-899
+explicit_mapping:
+  TASK-111: phase_1
+  TASK-112: phase_1
+  TASK-113: phase_1
+  TASK-113A: phase_1
+  TASK-114: phase_1
+  TASK-115: phase_1
+  TASK-116: phase_1
+  TASK-117: phase_1
+  TASK-118: phase_1
+  TASK-119: transition
+  TASK-200: phase_2

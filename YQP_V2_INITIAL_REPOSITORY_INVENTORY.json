@@ -1,0 +1,161 @@
+{
+  "platform_version": "2.0.0",
+  "task": "TASK-119",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "5af770e734cc2b7539ccd94393b7604332730aa21650df5263bc30a2d98260ca",
+      "size_bytes": 118
+    },
+    {
+      "path": "README.md",
+      "sha256": "525d4508b82f41609e31d0591c012dc71b4ec528df5383568063d5ca9105e34f",
+      "size_bytes": 1411
+    },
+    {
+      "path": "contracts/governance/YQP_V2_ENTRY_GATE_CHECKLIST.yaml",
+      "sha256": "e68125e07d38a6e2e4071d574a8d6ee8279f9a3af71ffed8693aeb5d24897f8a",
+      "size_bytes": 646
+    },
+    {
+      "path": "docs/architecture/YQP_V1_TO_V2_TRANSITION_DECISION.md",
+      "sha256": "c5b8a7f8fa1a9ec1faf9f2289f84634f74edc6ece6d4aeed1ec4fe4e05b43b5e",
+      "size_bytes": 865
+    },
+    {
+      "path": "docs/architecture/YQP_V2_ARCHITECTURE_VISION.md",
+      "sha256": "86047d3d9c0181836910eef7e08bd491cf62d849401b57f714053bfa252bcedb",
+      "size_bytes": 985
+    },
+    {
+      "path": "docs/architecture/YQP_V2_PHASE_ROADMAP.md",
+      "sha256": "e81ae65f6a821c9bb715f33f683a7ac4e04ed7391d9c15e45dcaeecaf2d0e19f",
+      "size_bytes": 1106
+    },
+    {
+      "path": "docs/architecture/YQP_V2_PROJECT_CHARTER.md",
+      "sha256": "2685e5e6e8f76c86926526bbe44ca4986df1bccc3a4cdab922a73a0b9115b9d2",
+      "size_bytes": 930
+    },
+    {
+      "path": "docs/governance/YQP_V2_VERSIONING_POLICY.md",
+      "sha256": "18e72bda8d20fb4c7502a28a76e626c6c72cf725747ef06413cddceafbb41e58",
+      "size_bytes": 680
+    },
+    {
+      "path": "docs/tasks/TASK-119_YQP_V2_TRANSITION.md",
+      "sha256": "aa3f039c0152770707780a8e1a4e820a4c521ca919ffa1c183d00052b02651a8",
+      "size_bytes": 1717
+    },
+    {
+      "path": "legacy_reference/README.md",
+      "sha256": "be9c7e2f57d3c4a6c695a0137d7cfd018c55f86935dc785d50ab7492b65427bc",
+      "size_bytes": 418
+    },
+    {
+      "path": "legacy_reference/STARTER_LEGACY_ROADMAP_REFERENCE.md",
+      "sha256": "965cc6928343b6ee1e6687cfc2d54a2c405c5aadc37c18d673199290b473417d",
+      "size_bytes": 1545
+    },
+    {
+      "path": "legacy_reference/STARTER_PROJECT_DESIGN_REFERENCE.md",
+      "sha256": "313c3594df4d5b31919fa61de5142480c55d09665b7d868a571e05904716aaf1",
+      "size_bytes": 1007
+    },
+    {
+      "path": "legacy_reference/STARTER_README_REFERENCE.md",
+      "sha256": "5ba7b68c3cb142f0fb61ff07fb1f71f3bc690007f5ed58d2e1a42232e18a7806",
+      "size_bytes": 781
+    },
+    {
+      "path": "migrations/PHASE1_ARTIFACT_MIGRATION_PLAN.md",
+      "sha256": "f08634b87def8af1726c0347513c28bccf0775f0fb6c122cb046347fb4084d8d",
+      "size_bytes": 982
+    },
+    {
+      "path": "migrations/PHASE1_SOURCE_TARGET_MANIFEST.yaml",
+      "sha256": "1266df8e40f5d268ba13aef457a66d3bdd0a7c4a2d7ffc7616bf5a7cab36eb2d",
+      "size_bytes": 991
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "914c2764271107414d63f63f8134b790eacc2ff6442d832f025c4b49be49057c",
+      "size_bytes": 600
+    },
+    {
+      "path": "registry/artifacts/YQP_V2_ARTIFACT_ADOPTION_REGISTER.yaml",
+      "sha256": "d198e9f37e41b64d3c1bd93b8c9bca12cd96f663e0c35a274fd9ba034653bdcf",
+      "size_bytes": 2348
+    },
+    {
+      "path": "registry/artifacts/YQP_V2_TASK_PHASE_MAPPING.yaml",
+      "sha256": "6da6ce9cf7135b0c9cfbfafa5ba4514ba508d5235e9128642f9e06eac25b4d5e",
+      "size_bytes": 543
+    },
+    {
+      "path": "src/yqp/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/candidates/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/data/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/eligibility/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/execution/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/features/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/governance/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/governance/transition.py",
+      "sha256": "e5ccbe4bb975cc9d73c48353955f907bfd22531b6ef3c792e85bd1e34d7d2f6e",
+      "size_bytes": 1459
+    },
+    {
+      "path": "src/yqp/monitoring/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/portfolio/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/prediction/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/yqp/risk/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "tests/contract/test_task_200_entry_gate.py",
+      "sha256": "8dc1cecb8cb55224c30434dceee798bdb9d9cfe618e25c27f4af7f63e14f6742",
+      "size_bytes": 397
+    }
+  ]
+}

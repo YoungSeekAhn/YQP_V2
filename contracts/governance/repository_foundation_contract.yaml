@@ -1,0 +1,14 @@
+contract_name: repository_foundation
+platform_version: 2.0.0
+architecture_generation: 2
+required_artifacts:
+  - README.md
+  - YQP_V2_PROJECT_CHARTER.md
+  - YQP_V2_ARCHITECTURE_VISION.md
+  - YQP_V2_PHASE_ROADMAP.md
+  - YQP_V2_VERSIONING_POLICY.md
+  - YQP_V2_ARTIFACT_ADOPTION_REGISTER.yaml
+  - YQP_V2_TASK_PHASE_MAPPING.yaml
+  - PHASE1_ARTIFACT_MIGRATION_PLAN.md
+  - PHASE1_SOURCE_TARGET_MANIFEST.yaml
+  - YQP_V2_ENTRY_GATE_CHECKLIST.yaml

@@ -1,0 +1,62 @@
+register_version: 1.0.0
+platform_version: 2.0.0
+review_task: TASK-119
+artifacts:
+  - artifact_id: TASK-111
+    name: Eligibility & Data Integrity
+    target_phase: 1
+    adoption_status: ADOPTED_WITH_METADATA_UPDATE
+    required_actions: [attach_v2_identity, preserve_acceptance_evidence]
+  - artifact_id: TASK-112
+    name: Feature Registry Foundation
+    target_phase: 1
+    adoption_status: ADOPTED_WITH_METADATA_UPDATE
+    current_version: 0.5.0
+    required_actions: [register_under_v2, preserve_semver]
+  - artifact_id: TASK-113_113A
+    name: Price Momentum Risk Liquidity
+    target_phase: 1
+    adoption_status: ADOPTED_WITH_CONTRACT_UPDATE
+    required_actions: [map_to_v2_feature_contract, run_contract_tests]
+  - artifact_id: TASK-114
+    name: Market Industry Relative
+    target_phase: 1
+    adoption_status: ADOPTED_WITH_CONTRACT_UPDATE
+    known_limitations: [industry_activation_temporal_constraint]
+  - artifact_id: TASK-115
+    name: Fundamental Value Growth Quality
+    target_phase: 1
+    adoption_status: ADOPTED_WITH_CONTRACT_UPDATE
+    known_limitations: [ready_with_limitation_sources]
+  - artifact_id: TASK-116
+    name: Investor Flow Ownership Event
+    target_phase: 1
+    adoption_status: REQUIRES_REVALIDATION
+    dataset_ids:
+      - pykrx-investor-flow-38b2afe06c971a31
+      - pykrx-market-ownership-bd8dd505499ffd00
+    approved_scope: PILOT_20_KOSPI_120_TRADING_DAYS
+  - artifact_id: TASK-117
+    name: Analysis Candidate Selection Engine
+    target_phase: 1
+    adoption_status: REQUIRES_REVALIDATION
+    required_actions: [run_gate_b3, preserve_recall_first_boundary]
+  - artifact_id: TASK-118
+    name: Integrated Feature Data Operational Validation Framework
+    target_phase: 1
+    adoption_status: ADOPTED_AS_OPERATIONAL_VALIDATION_FRAMEWORK
+    implementation_status: COMPLETE
+    operational_status: BLOCKED_TEMPORAL_ALIGNMENT
+    block_reason: LATEST_CONFIRMED_CLOSE_PRECEDES_INDUSTRY_ACTIVATION
+    prohibited_migration_action: DO_NOT_MARK_OPERATIONALLY_ACCEPTED
+legacy_items:
+  - item: forced_top_n_selection
+    status: REPLACED
+  - item: single_score_investment_decision
+    status: REPLACED
+  - item: deep_learning_as_mandatory_phase
+    status: DEPRECATED_AS_OFFICIAL_ROADMAP
+  - item: basic_future_return_label
+    status: RESEARCH_ONLY
+  - item: pattern1
+    status: RESEARCH_ONLY_PENDING_REVIEW
